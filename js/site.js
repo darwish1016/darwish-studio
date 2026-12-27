@@ -194,6 +194,7 @@
     'index': 'Omar Darwish', '': 'Omar Darwish',
     'sebu-sanctuary': 'Sebu Sanctuary', 'homelend': 'Homelend Solutions',
     'ignite-training': 'Ignite Training', 'callaughan-partners': 'Callaughan Partners', 'seek-consciousness': 'Seek Consciousness',
+    'jill-lalonde': 'Jill LaLonde',
   };
   const pageKey = (url) => url.pathname.split('/').pop().replace(/\.html$/, '');
   const curtain = document.createElement('div');
